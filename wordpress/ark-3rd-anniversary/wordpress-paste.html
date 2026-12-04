@@ -1,0 +1,551 @@
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+#ark3 {
+  --navy: #0e1150;
+  --navy-deep: #080a33;
+  --gold: #c9a24a;
+  --gold-light: #e8cf8a;
+  --red: #9b1016;
+  --maroon: #3a0a0d;
+  --ink: #1d1b22;
+  --muted: #55525c;
+  --paper: #faf7f0;
+  --line: #e7e1d3;
+  --toronto: #d4141c;
+  --texas: #2f5e93;
+  --liverpool: #0f3b33;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 19px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: #fff;
+  /* break out of narrow WordPress content columns */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  overflow-x: hidden;
+}
+#ark3 *, #ark3 *::before, #ark3 *::after { box-sizing: border-box; }
+#ark3 img { max-width: 100%; height: auto; display: block; }
+#ark3 p { margin: 0 0 1.1em; }
+#ark3 h1, #ark3 h2, #ark3 h3 { margin: 0; font-weight: 700; line-height: 1.15; }
+#ark3 a { color: inherit; }
+
+#ark3 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+#ark3 .section { padding: 96px 0; }
+#ark3 .eyebrow {
+  font-family: "Poppins", sans-serif; font-size: 13px; font-weight: 600;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--gold);
+  margin: 0 0 14px; display: flex; align-items: center; gap: 12px;
+}
+#ark3 .eyebrow::before { content: ""; width: 36px; height: 2px; background: currentColor; }
+#ark3 .h2 {
+  font-family: "Cinzel", serif; color: var(--navy);
+  font-size: clamp(28px, 3.6vw, 44px); letter-spacing: .02em; margin-bottom: 26px;
+}
+#ark3 .h2 span { display: block; color: var(--red); font-size: .62em; letter-spacing: .14em; margin-top: 8px; }
+#ark3 .lead { font-size: 21px; color: var(--muted); }
+#ark3 .btn {
+  display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+  font-family: "Poppins", sans-serif; font-weight: 600; font-size: 15px;
+  padding: 15px 28px; border-radius: 999px; transition: transform .2s, background .2s, color .2s;
+}
+#ark3 .btn:hover { transform: translateY(-2px); }
+#ark3 .btn-gold { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: var(--navy-deep); }
+#ark3 .btn-ghost { border: 1.5px solid rgba(255,255,255,.55); color: #fff; }
+#ark3 .btn-ghost:hover { background: #fff; color: var(--navy); }
+
+/* ---------- HERO ---------- */
+#ark3 .hero {
+  position: relative; color: #fff; text-align: center;
+  padding: 90px 0 120px; isolation: isolate;
+  background: var(--navy-deep) url("IMG_BASE/hero-building.webp") center 30% / cover no-repeat;
+}
+#ark3 .hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(8,10,51,.55), rgba(8,10,51,.8) 75%),
+    linear-gradient(180deg, rgba(8,10,51,.2) 0%, rgba(8,10,51,0) 40%, rgba(58,10,13,.7) 100%);
+}
+#ark3 .hero-org {
+  font-family: "Poppins", sans-serif; font-weight: 600; font-size: 14px;
+  letter-spacing: .3em; text-transform: uppercase; color: var(--gold-light); margin: 0 0 22px;
+}
+#ark3 .hero-wordmark {
+  font-family: "Cinzel", serif; font-weight: 700; font-size: clamp(22px, 3vw, 34px);
+  letter-spacing: .12em; color: var(--gold-light);
+  text-shadow: 0 2px 0 #7a5a17, 0 6px 20px rgba(0,0,0,.5); margin: 0;
+}
+#ark3 .hero-badge { width: min(300px, 62vw); margin: 6px auto 4px; filter: drop-shadow(0 18px 40px rgba(0,0,0,.55)); }
+#ark3 .hero h1 {
+  font-family: "Poppins", sans-serif; font-weight: 800; text-transform: uppercase;
+  font-size: clamp(30px, 5.4vw, 64px); letter-spacing: .01em; margin: 18px auto 14px; max-width: 900px;
+}
+#ark3 .hero h1 em { font-style: normal; color: var(--gold); }
+#ark3 .hero-sub { font-size: clamp(18px, 2vw, 22px); color: rgba(255,255,255,.85); max-width: 680px; margin: 0 auto 34px; }
+#ark3 .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+#ark3 .hero-address {
+  margin-top: 40px; font-family: "Poppins", sans-serif; font-size: 13px;
+  letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.7);
+}
+
+/* ---------- STATS ---------- */
+#ark3 .stats { position: relative; margin-top: -56px; z-index: 2; }
+#ark3 .stats-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  background: #fff; border-radius: 18px; box-shadow: 0 24px 60px rgba(14,17,80,.16);
+  border-top: 4px solid var(--gold); overflow: hidden;
+}
+#ark3 .stat { padding: 30px 24px; text-align: center; border-right: 1px solid var(--line); }
+#ark3 .stat:last-child { border-right: 0; }
+#ark3 .stat b { display: block; font-family: "Poppins", sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 42px); color: var(--navy); line-height: 1.1; }
+#ark3 .stat small { display: block; margin-top: 6px; font-size: 16px; color: var(--muted); line-height: 1.35; }
+
+/* ---------- IMPACT ---------- */
+#ark3 .split { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; }
+#ark3 .dropcap::first-letter {
+  float: left; font-family: "Cinzel", serif; font-size: 4.6em; line-height: .82;
+  padding: 6px 12px 0 0; color: var(--navy);
+}
+#ark3 .framed { position: relative; }
+#ark3 .framed img { border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,.18); }
+#ark3 .framed::after {
+  content: ""; position: absolute; inset: 22px -22px -22px 22px; z-index: -1;
+  border: 2px solid var(--gold); border-radius: 14px;
+}
+#ark3 .framed { isolation: isolate; }
+
+/* ---------- FOOD BANK ---------- */
+#ark3 .tint { background: var(--paper); }
+#ark3 .fb-head { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: end; margin-bottom: 44px; }
+#ark3 .big-num { font-family: "Poppins", sans-serif; font-weight: 800; color: var(--red); font-size: clamp(54px, 7vw, 92px); line-height: 1; }
+#ark3 .gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 240px 240px; gap: 12px; }
+#ark3 .gallery figure { margin: 0; position: relative; overflow: hidden; border-radius: 12px; }
+#ark3 .gallery figure:first-child { grid-row: span 2; }
+#ark3 .gallery figure:last-child { grid-column: span 2; }
+#ark3 .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+#ark3 .gallery figure:hover img { transform: scale(1.04); }
+#ark3 .gallery figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 16px 12px;
+  background: linear-gradient(transparent, rgba(8,10,51,.85)); color: #fff;
+  font-family: "Poppins", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+}
+#ark3 .fb-body { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 48px; }
+#ark3 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 22px; padding: 0; list-style: none; }
+#ark3 .chips li {
+  font-family: "Poppins", sans-serif; font-size: 13px; font-weight: 500;
+  padding: 7px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line); color: var(--navy);
+}
+#ark3 .chips li.hq { background: var(--navy); color: #fff; border-color: var(--navy); }
+#ark3 .chip-label { font-family: "Poppins", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
+
+/* ---------- EMERGENCY ---------- */
+#ark3 .er-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; align-items: start; }
+#ark3 .er-photos { display: grid; gap: 12px; position: sticky; top: 90px; }
+#ark3 .er-photos img { border-radius: 12px; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+#ark3 .cards { display: grid; gap: 16px; margin: 26px 0 28px; }
+#ark3 .card {
+  background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--red);
+  border-radius: 12px; padding: 22px 24px; box-shadow: 0 6px 20px rgba(14,17,80,.05);
+}
+#ark3 .card h3 { font-family: "EB Garamond", serif; font-size: 22px; color: var(--navy); margin-bottom: 6px; }
+#ark3 .card h3 small { font-family: "Poppins", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .1em; color: var(--red); display: block; margin-bottom: 4px; }
+#ark3 .card p { margin: 0; color: var(--muted); }
+#ark3 .wide-photo { margin-top: 56px; border-radius: 16px; overflow: hidden; }
+#ark3 .wide-photo img { width: 100%; aspect-ratio: 21/8; object-fit: cover; }
+
+/* ---------- MISSIONS ---------- */
+#ark3 .missions { background: var(--navy-deep); color: rgba(255,255,255,.88); }
+#ark3 .missions .h2 { color: #fff; }
+#ark3 .missions .h2 span { color: var(--gold); }
+#ark3 .missions-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-bottom: 56px; }
+#ark3 .missions strong { color: var(--gold-light); font-weight: 600; }
+#ark3 .city { display: grid; grid-template-columns: 1fr 1fr 64px; gap: 6px; margin-bottom: 6px; padding: 6px; border-radius: 4px; }
+#ark3 .city img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+#ark3 .city-name {
+  display: flex; align-items: center; justify-content: center;
+  writing-mode: vertical-rl; text-orientation: upright;
+  font-family: "Cinzel", serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; color: #fff;
+}
+#ark3 .city.toronto { background: var(--toronto); }
+#ark3 .city.texas { background: var(--texas); }
+#ark3 .city.liverpool { background: var(--liverpool); }
+
+/* ---------- CHURCH PLANTING ---------- */
+#ark3 .cp-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: center; }
+#ark3 .cp-num { display: flex; align-items: baseline; gap: 14px; margin: 4px 0 24px; }
+#ark3 .cp-num b { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: var(--navy); }
+#ark3 .cp-num span { font-size: 19px; color: var(--muted); line-height: 1.3; }
+#ark3 .cp-visual {
+  position: relative; border-radius: 20px; overflow: hidden; isolation: isolate;
+  background: linear-gradient(160deg, #fff 0%, #f3e7e7 45%, var(--red) 75%, var(--maroon) 100%);
+  padding: 40px 0 0; display: flex; flex-direction: column; justify-content: flex-end;
+}
+#ark3 .cp-visual img.portrait { width: 88%; margin: 0 auto 0 -4%; }
+#ark3 .qr-card {
+  position: absolute; right: 20px; bottom: 20px; width: 170px; background: #fff; border-radius: 14px;
+  padding: 14px; text-align: center; box-shadow: 0 16px 40px rgba(0,0,0,.35);
+  font-family: "Poppins", sans-serif; font-size: 11.5px; font-weight: 600; line-height: 1.35; color: var(--ink);
+}
+#ark3 .qr-card img { margin: 8px auto 0; }
+
+/* ---------- ARK GARDENS ---------- */
+#ark3 .gardens { background: linear-gradient(180deg, var(--paper), #fff); }
+#ark3 .event-banner {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center;
+  background: var(--navy); color: #fff; border-radius: 18px; padding: 26px 32px; margin-bottom: 56px;
+  box-shadow: 0 20px 50px rgba(14,17,80,.25);
+}
+#ark3 .date-tile {
+  background: linear-gradient(150deg, var(--gold-light), var(--gold)); color: var(--navy-deep);
+  border-radius: 14px; width: 104px; text-align: center; padding: 12px 6px; font-family: "Poppins", sans-serif;
+}
+#ark3 .date-tile small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+#ark3 .date-tile b { display: block; font-size: 44px; font-weight: 800; line-height: 1; }
+#ark3 .event-banner h3 { font-family: "Cinzel", serif; font-size: clamp(20px, 2.4vw, 28px); letter-spacing: .04em; }
+#ark3 .event-banner p { margin: 6px 0 0; color: rgba(255,255,255,.78); font-size: 17px; }
+#ark3 .gardens-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+#ark3 .gardens-photos { display: grid; gap: 12px; }
+#ark3 .gardens-photos img { border-radius: 14px; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+#ark3 .uses { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 4px 0 24px; }
+#ark3 .uses li {
+  font-family: "Poppins", sans-serif; font-size: 13px; font-weight: 500; color: var(--red);
+  border: 1px solid rgba(155,16,22,.25); background: #fff; padding: 7px 14px; border-radius: 999px;
+}
+#ark3 .feature-list { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 10px; }
+#ark3 .feature-list li { display: flex; gap: 12px; align-items: baseline; }
+#ark3 .feature-list li::before { content: "✦"; color: var(--gold); font-size: 14px; }
+
+/* ---------- CLOSING ---------- */
+#ark3 .closing {
+  position: relative; color: #fff; text-align: center; padding: 100px 0 0; isolation: isolate;
+  background: var(--maroon);
+}
+#ark3 .closing::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: radial-gradient(ellipse at 50% 0%, rgba(201,162,74,.28), transparent 60%),
+              linear-gradient(180deg, var(--red), var(--maroon) 70%);
+}
+#ark3 .closing blockquote {
+  font-family: "EB Garamond", serif; font-style: italic; font-size: clamp(22px, 2.8vw, 32px);
+  max-width: 860px; margin: 0 auto 40px; line-height: 1.45;
+}
+#ark3 .closing-bar {
+  margin-top: 80px; border-top: 1px solid rgba(255,255,255,.18); padding: 26px 0 30px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  font-family: "Poppins", sans-serif; text-align: left;
+}
+#ark3 .closing-bar b { display: block; font-size: 18px; letter-spacing: .04em; }
+#ark3 .closing-bar small { font-size: 13px; letter-spacing: .06em; color: rgba(255,255,255,.7); text-transform: uppercase; }
+#ark3 .closing-bar .gp { font-weight: 700; font-size: 18px; letter-spacing: .04em; color: var(--gold-light); }
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 960px) {
+  #ark3 .section { padding: 72px 0; }
+  #ark3 .split, #ark3 .fb-head, #ark3 .fb-body, #ark3 .er-grid,
+  #ark3 .missions-intro, #ark3 .cp-grid, #ark3 .gardens-grid { grid-template-columns: 1fr; gap: 36px; }
+  #ark3 .fb-body, #ark3 .missions-intro { gap: 0; }
+  #ark3 .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  #ark3 .stat:nth-child(2) { border-right: 0; }
+  #ark3 .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  #ark3 .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 260px 180px 180px; }
+  #ark3 .gallery figure:first-child { grid-column: span 2; grid-row: auto; }
+  #ark3 .framed::after { inset: 14px -14px -14px 14px; }
+  #ark3 .er-photos { position: static; }
+}
+@media (max-width: 600px) {
+  #ark3 { font-size: 18px; }
+  #ark3 .wrap { padding: 0 16px; }
+  #ark3 .hero { padding: 64px 0 100px; }
+  #ark3 .stat { padding: 22px 12px; }
+  #ark3 .city { grid-template-columns: 1fr 1fr; }
+  #ark3 .city-name { grid-column: span 2; grid-row: 1; writing-mode: horizontal-tb; letter-spacing: .3em; padding: 6px 0; }
+  #ark3 .event-banner { grid-template-columns: auto 1fr; padding: 22px; }
+  #ark3 .event-banner .btn { grid-column: span 2; justify-content: center; }
+  #ark3 .qr-card { width: 140px; right: 12px; bottom: 12px; }
+  #ark3 .closing-bar { justify-content: center; text-align: center; }
+}
+</style>
+
+<div id="ark3">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <p class="hero-org">Ark of Light for All Nations</p>
+      <p class="hero-wordmark">ARK OF LIGHT</p>
+      <img class="hero-badge" src="IMG_BASE/anniversary-badge.webp" width="700" height="717"
+           alt="Ark of Light 3rd Year Anniversary crest">
+      <h1>Ark of Light <em>3rd Year Anniversary</em></h1>
+      <p class="hero-sub">A beacon of hope, compassion, spiritual revival and transformational impact since its official launch on 11th November 2023.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#ark-gardens">Ark Gardens · 22 Nov 2026</a>
+        <a class="btn btn-ghost" href="#church-planting">Find a Gospel Pillars Church</a>
+      </div>
+      <p class="hero-address">11, Kudirat Abiola Way, Alausa Ikeja, Lagos</p>
+    </div>
+  </header>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat"><b>17,000+</b><small>families served by the Ark Food Bank</small></div>
+        <div class="stat"><b>13</b><small>Gospel Pillars Church locations in Lagos</small></div>
+        <div class="stat"><b>20+</b><small>Nigerian states reached during COVID-19</small></div>
+        <div class="stat"><b>3,000+</b><small>families relieved in Edo State</small></div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+  <!-- IMPACT -->
+  <section class="section" id="impact">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Three years of impact</p>
+        <h2 class="h2">The Impact of the Ark of Light for All Nations</h2>
+        <p class="dropcap lead">Since its official launch by Prophet Isaiah Macwealth on 11th November 2023, the Ark of Light for All Nations has continued to emerge as a beacon of hope, compassion, spiritual revival and transformational impact.</p>
+        <p>Beyond serving as a centre for worship and spiritual development, the Ark has become a strategic hub for humanitarian interventions, emergency response, global missions and the expansion of the Gospel.</p>
+      </div>
+      <div class="framed">
+        <img src="IMG_BASE/ark-aerial.webp" width="1080" height="758" loading="lazy"
+             alt="Aerial view of the Ark of Light for All Nations building on Kudirat Abiola Way, Alausa Ikeja, Lagos">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOD BANK -->
+  <section class="section tint" id="ark-food-bank">
+    <div class="wrap">
+      <div class="fb-head">
+        <div>
+          <p class="eyebrow">The Ark Food Bank</p>
+          <h2 class="h2">Restoring Hope, <span>One Family at a Time</span></h2>
+        </div>
+        <div>
+          <div class="big-num">17,000+</div>
+          <p class="lead" style="margin:8px 0 0">Since its inception, the Ark Food Bank has provided free food and essential groceries to over 17,000 families through its periodic Open Pantry Day initiatives.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure>
+          <img src="IMG_BASE/open-pantry-street.webp" width="1012" height="674" loading="lazy"
+               alt="Crowds gathered outside the Ark of Light for the Special Open Pantry Day in Lagos, 5th June 2026">
+        </figure>
+        <figure><img src="IMG_BASE/open-pantry-crowd.webp" width="796" height="447" loading="lazy" alt="Families attending the Ark Food Bank Open Pantry Day in Lagos"></figure>
+        <figure><img src="IMG_BASE/food-bank-shelves.webp" width="667" height="450" loading="lazy" alt="Ark Food Bank volunteers beside shelves stocked with groceries"></figure>
+        <figure><img src="IMG_BASE/food-bank-outreach.webp" width="662" height="441" loading="lazy" alt="Volunteers handing out groceries at an Ark Food Bank Open Pantry event abroad"></figure>
+      </div>
+
+      <div class="fb-body">
+        <div>
+          <p>What began as an expression of compassion has grown into a significant humanitarian intervention, bringing relief and renewed hope to families in Ikeja, several cities across Nigeria and communities around the world.</p>
+          <p>The Ark Food Bank currently operates dedicated food bank facilities in Lagos, Nigeria, and Arlington, Texas, United States, while extending its outreach through Open Pantry events in several cities, including Liverpool, London, Glasgow, Toronto, Pretoria, Accra and Manila, among others.</p>
+        </div>
+        <div>
+          <p class="chip-label">Dedicated food bank facilities</p>
+          <ul class="chips">
+            <li class="hq">Lagos, Nigeria</li>
+            <li class="hq">Arlington, Texas, USA</li>
+          </ul>
+          <p class="chip-label">Open Pantry events</p>
+          <ul class="chips">
+            <li>Liverpool</li><li>London</li><li>Glasgow</li><li>Toronto</li><li>Pretoria</li><li>Accra</li><li>Manila</li>
+          </ul>
+          <p>It also maintains a global emergency response base to coordinate humanitarian interventions and provide timely assistance to vulnerable communities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCY RESPONSE -->
+  <section class="section" id="emergency-response">
+    <div class="wrap">
+      <div class="er-grid">
+        <div class="er-photos">
+          <img src="IMG_BASE/food-bank-truck.webp" width="1050" height="694" loading="lazy" alt="Ark Food Bank delivery truck">
+          <img src="IMG_BASE/relief-supplies.webp" width="1048" height="548" loading="lazy" alt="Bags of rice, yams and essential food supplies ready for distribution">
+        </div>
+        <div>
+          <p class="eyebrow">Emergency Response</p>
+          <h2 class="h2">Compassion in Action</h2>
+          <p>At the heart of Prophet Isaiah Macwealth's vision for the Ark is a deep commitment to responding to humanity's needs, particularly in times of crisis and adversity. This conviction has inspired several humanitarian and emergency response initiatives, coordinated through the Ark Food Bank Emergency Response Centre.</p>
+          <p style="margin-bottom:0">Some notable interventions include:</p>
+          <div class="cards">
+            <article class="card">
+              <h3><small>2020 – 2021</small>COVID-19 Relief Efforts</h3>
+              <p>Emergency food distribution and humanitarian support extended to vulnerable individuals and families across more than 20 states in Nigeria during the COVID-19 pandemic.</p>
+            </article>
+            <article class="card">
+              <h3><small>2023 &amp; 2024</small>Miracle Jesus Crusades Emergency Response</h3>
+              <p>Over 3,000 families, including women, children and the elderly, across four communities in Edo State received essential relief materials and emergency medical care as part of a targeted humanitarian intervention.</p>
+            </article>
+            <article class="card">
+              <h3><small>Lagos</small>60 Days of Praise for Nigeria Emergency Response</h3>
+              <p>The Ark Food Bank made significant donations of food items to support the humanitarian outreaches of the 60 Days of Praise Initiative, extending relief to the poor and vulnerable across several communities in Lagos.</p>
+            </article>
+          </div>
+          <p>These interventions reflect the Ark's commitment to translating compassion into practical action and ensuring that help reaches those who need it most.</p>
+        </div>
+      </div>
+      <div class="wide-photo">
+        <img src="IMG_BASE/volunteers.webp" width="1080" height="309" loading="lazy" alt="Ark Food Bank volunteers gathered for a group photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL MISSIONS -->
+  <section class="section missions" id="global-missions">
+    <div class="wrap">
+      <div class="missions-intro">
+        <div>
+          <p class="eyebrow">A Global Missions Base</p>
+          <h2 class="h2">Taking the Gospel <span>to the Nations</span></h2>
+          <p>The Ark of Light for All Nations serves as a strategic launchpad for missionary activities and Gospel outreach across continents. Through the vision and missionary mandate of Prophet Isaiah Macwealth, the Ark continues to facilitate programmes and evangelistic outreaches that extend the reach of the Gospel beyond geographical boundaries.</p>
+        </div>
+        <div>
+          <p>Among these initiatives is <strong>An Evening with Jesus (AEJ)</strong> crusade series, which has taken the message of Jesus Christ to cities around the world including Texas, Toronto, Liverpool and Lagos, among others. These gatherings have provided platforms for spiritual encounters, the preaching of the Gospel, miracles and the transformation of lives across different nations.</p>
+          <p>The Ark of Light for all Nations remains committed to advancing this global mandate and establishing a lasting presence for the Gospel in communities around the world.</p>
+        </div>
+      </div>
+
+      <div class="city toronto">
+        <img src="IMG_BASE/toronto-1.webp" width="1069" height="621" loading="lazy" alt="Worshippers at An Evening with Jesus crusade in Toronto">
+        <img src="IMG_BASE/toronto-2.webp" width="1068" height="617" loading="lazy" alt="Ministration on stage at An Evening with Jesus in Toronto">
+        <div class="city-name" aria-hidden="true">TORONTO</div>
+      </div>
+      <div class="city texas">
+        <img src="IMG_BASE/texas-1.webp" width="1081" height="733" loading="lazy" alt="Packed auditorium at An Evening with Jesus crusade in Texas">
+        <img src="IMG_BASE/texas-2.webp" width="1064" height="740" loading="lazy" alt="Worship at An Evening with Jesus in Texas">
+        <div class="city-name" aria-hidden="true">TEXAS</div>
+      </div>
+      <div class="city liverpool">
+        <img src="IMG_BASE/liverpool-1.webp" width="1063" height="598" loading="lazy" alt="Congregation at An Evening with Jesus crusade in Liverpool">
+        <img src="IMG_BASE/liverpool-2.webp" width="1061" height="600" loading="lazy" alt="Ministers on stage at An Evening with Jesus in Liverpool, UK">
+        <div class="city-name" aria-hidden="true">LIVERPOOL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHURCH PLANTING -->
+  <section class="section" id="church-planting">
+    <div class="wrap cp-grid">
+      <div>
+        <p class="eyebrow">Church Planting</p>
+        <h2 class="h2">Extending the Reach <span>of the Gospel</span></h2>
+        <div class="cp-num"><b>13</b><span>Gospel Pillars Church<br>locations across Lagos</span></div>
+        <p>From the church that first emerged within the Ark of Light, the vision of Gospel Pillars Church has continued to expand. Today, <strong>twelve additional churches have been planted in strategic locations across Lagos</strong>, bringing the total number of Gospel Pillars Church locations in the city to thirteen.</p>
+        <p>This remarkable expansion reflects the growing reach of the ministry and its commitment to taking the Gospel closer to communities, raising a new generation of believers and establishing vibrant centres of worship across the city.</p>
+        <p>The expanded ministry workforce, leadership capacity and operational infrastructure nurtured through the Ark of Light have contributed significantly to this growth, reinforcing its role as a catalyst for church planting and the advancement of the Gospel.</p>
+        <p>The Ark of Light for All Nations remains committed to its divine mandate of bringing hope to humanity, raising spiritual leaders, serving communities and taking the Gospel to the nations.</p>
+      </div>
+      <div class="cp-visual">
+        <img class="portrait" src="IMG_BASE/portrait.webp" width="900" height="816" loading="lazy" alt="Gospel Pillars International minister">
+        <div class="qr-card">
+          To access all churches in Lagos &amp; around the world, SCAN QR CODE
+          <img src="IMG_BASE/church-finder-qr.png" width="448" height="444" loading="lazy" alt="QR code to find all Gospel Pillars churches in Lagos and around the world">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARK GARDENS -->
+  <section class="section gardens" id="ark-gardens">
+    <div class="wrap">
+      <div class="event-banner">
+        <div class="date-tile"><small>Sun · Nov</small><b>22</b><small>2026</small></div>
+        <div>
+          <h3>Unveiling of Ark Gardens</h3>
+          <p>Ark of Light premises · 11, Kudirat Abiola Way, Alausa Ikeja, Lagos</p>
+        </div>
+        <a class="btn btn-gold" href="#ark-gardens-details">Discover Ark Gardens</a>
+      </div>
+
+      <div class="gardens-grid" id="ark-gardens-details">
+        <div>
+          <p class="eyebrow">Ark Gardens</p>
+          <h2 class="h2">Intimate Conference <span>&amp; Lodging Centre</span></h2>
+          <p class="lead">On Sunday, 22nd November 2026, the Ark of Light unveiled <strong>Ark Gardens</strong>, a contemporary Conference Centre and Lodging facility designed to provide an exceptional environment for gatherings, hospitality and personal renewal.</p>
+          <p>Located within the Ark of Light premises, Ark Gardens features:</p>
+          <ul class="feature-list">
+            <li>Modern conference facilities</li>
+            <li>Multi-room serviced apartments</li>
+            <li>Comfortable lodges</li>
+          </ul>
+          <p>It offers a welcoming and serene environment for Christian conferences, intimate spiritual gatherings, birthdays, corporate trainings, retreats and other programmes designed to inspire spiritual elevation, personal development and revival.</p>
+          <p>Ark Gardens represents another dimension of the Ark's commitment to providing world-class facilities and creating enabling environments for meaningful encounters, fellowship and transformational experiences.</p>
+        </div>
+        <div class="gardens-photos">
+          <img src="IMG_BASE/gardens-exterior.webp" width="1076" height="605" loading="lazy" alt="Exterior of Ark Gardens conference and lodging centre at the Ark of Light, Ikeja">
+          <img src="IMG_BASE/gardens-hall.webp" width="1090" height="611" loading="lazy" alt="Gold and white banquet hall inside Ark Gardens">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- CLOSING -->
+  <footer class="closing">
+    <div class="wrap">
+      <blockquote>Bringing hope to humanity, raising spiritual leaders, serving communities and taking the Gospel to the nations.</blockquote>
+      <a class="btn btn-gold" href="#church-planting">Find a Gospel Pillars Church</a>
+      <div class="closing-bar">
+        <div>
+          <b>ARK OF LIGHT FOR ALL NATIONS</b>
+          <small>11, Kudirat Abiola Way, Alausa Ikeja Lagos</small>
+        </div>
+        <div class="gp">GOSPEL PILLARS INT'L</div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Structured data: helps Google show the event and organisation in search results.
+     Before going live, replace image paths with full https:// URLs from the WordPress media library. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Church",
+      "@id": "#ark-of-light",
+      "name": "Ark of Light for All Nations",
+      "parentOrganization": { "@type": "Organization", "name": "Gospel Pillars International" },
+      "foundingDate": "2023-11-11",
+      "founder": { "@type": "Person", "name": "Prophet Isaiah Macwealth" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "11, Kudirat Abiola Way, Alausa",
+        "addressLocality": "Ikeja",
+        "addressRegion": "Lagos",
+        "addressCountry": "NG"
+      }
+    },
+    {
+      "@type": "Event",
+      "name": "Unveiling of Ark Gardens – Ark of Light 3rd Year Anniversary",
+      "description": "The Ark of Light unveiled Ark Gardens, a contemporary Conference Centre and Lodging facility with modern conference facilities, multi-room serviced apartments and comfortable lodges.",
+      "startDate": "2026-11-22",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "image": ["IMG_BASE/gardens-exterior.webp", "IMG_BASE/gardens-hall.webp"],
+      "location": {
+        "@type": "Place",
+        "name": "Ark of Light for All Nations",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "11, Kudirat Abiola Way, Alausa",
+          "addressLocality": "Ikeja",
+          "addressRegion": "Lagos",
+          "addressCountry": "NG"
+        }
+      },
+      "organizer": { "@id": "#ark-of-light" }
+    }
+  ]
+}
+</script>

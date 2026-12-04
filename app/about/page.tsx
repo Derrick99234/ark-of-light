@@ -1,183 +1,180 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import Navbar from "../components/navbar";
-import Footer from "../components/footer";
+import Image from "next/image";
+import { Counter } from "@/app/components/counter";
 
 export const metadata: Metadata = {
-  title: "About Ark of Light for All Nations",
-  description:
-    "Ark of Light for all Nations is the global headquarters of the ministry of Prophet Isaiah Macwealth, launched on the 11th of November 2023 as a base for his global ministry operations, missions, and charity.",
+  title: "About Us",
+  description: "Ark of Light for all Nations is the global headquarters of the ministry of Prophet Isaiah Macwealth, launched on the 11th of November 2023.",
+  alternates: { canonical: "/about" },
 };
 
-const amenities = [
-  "Bible School",
-  "Tuition Free Primary & Secondary Schools",
-  "Music Recording Studios",
-  "Conference Rooms",
-  "Prayer Mountain",
-  "Lounges & Lodges",
-  "Multipurpose Event Halls",
-  "Christian Bookshop",
-];
-
-export default function AboutPage() {
+export default function AboutUsPage() {
   return (
     <>
-      <Navbar />
-      <main className="flex-1 bg-white text-stone-900">
-        {/* Page Hero */}
-        <section className="relative overflow-hidden border-b border-stone-200/80 bg-gradient-to-b from-stone-50 via-white to-amber-50/30 py-20 md:py-28">
-          <div
-            aria-hidden
-            className="absolute inset-0 bg-cover bg-center opacity-10"
-            style={{
-              backgroundImage:
-                "url(https://arkoflightforallnations.com/wp-content/uploads/2025/09/MAIN-HALL-4.jpg)",
-            }}
-          />
-          <div className="relative mx-auto max-w-6xl px-6">
-            <p className="mb-4 text-xs font-semibold tracking-widest text-amber-700 uppercase">
-              About Ark of Light for All Nations
-            </p>
-            <h1 className="max-w-4xl font-display text-4xl font-bold tracking-tight text-stone-950 sm:text-5xl lg:text-6xl">
-              Global Headquarters of Prophet Isaiah Macwealth
-            </h1>
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
-              Ark of Light for all Nations is the global headquarters of the ministry of Prophet Isaiah Macwealth, launched on the 11th of November 2023 as a base for his global ministry operations, missions, and charity.
-            </p>
+      <header className="phero "><Image src="/images/building-street.webp" alt="" width={1800} height={1012} sizes="100vw" preload />{" "}<div className="wrap">
+        <div className="crumbs fade-in"><Link href="/">Home</Link><span>/</span><span>About</span></div>
+        <div className="eyebrow fade-in" style={{ marginTop: "18px" }}>About Us</div>
+        <h1><span className="line"><span>About Ark of Light</span></span><span className="line"><span><em>For All Nations</em></span></span></h1>
+      </div></header>
+      <section className="mission">
+        <div className="wrap">
+          <div className="eyebrow rv">#Arkoflightforallnations</div>
+          <h2 data-words=""><span className="w">Ark</span> <span className="w">of</span> <span className="w">Light</span> <span className="w">for</span> <span className="w">all</span> <span className="w">Nations</span> <span className="w">is</span> <span className="w">the</span> <span className="w">global</span> <span className="w">headquarters</span> <span className="w">of</span> <span className="w">the</span> <span className="w">ministry</span> <span className="w">of</span> <span className="w">Prophet</span> <span className="w">Isaiah</span> <span className="w">Macwealth,</span> <span className="w">launched</span> <span className="w">on</span> <span className="w">the</span> <span className="w">11th</span> <span className="w">of</span> <span className="w">November</span> <span className="w">2023</span> <span className="w">as</span> <span className="w">a</span> <span className="w">base</span> <span className="w">for</span> <span className="w">his</span> <span className="w">global</span> <span className="w">ministry</span> <span className="w">operations,</span> <span className="w">missions,</span> <span className="w">and</span> <span className="w">charity.</span></h2>
+        </div>
+      </section>
+      <section className="sec" style={{ paddingTop: "0" }}>
+        <div className="wrap split">
+          <div className="split-media rv">
+            <div className="arch"><Image src="/images/building-aerial.webp" alt="Aerial view of the Ark of Light for All Nations" width={1800} height={1265} sizes="(max-width: 1000px) 100vw, 50vw" data-parallax style={{ height: "115%" }} /></div>
           </div>
-        </section>
-
-        {/* Narrative & Photo Section */}
-        <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-          <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-            <div className="space-y-6 text-base leading-relaxed text-stone-700">
-              <p>
-                Ark of Light for all Nations is the global headquarters of the ministry of Prophet Isaiah Macwealth, launched on the 11th of November 2023 as a base for his global ministry operations, missions, and charity.
-              </p>
-              <p>
-                The facility which sits on almost 9,000 square meters of prime property located in the high value commercial area of Oregun, Ikeja, serves as a sanctuary of refuge, food bank and emergency response center for local, national and international charity efforts.
-              </p>
-              <p>
-                The multi-billion Naira facility has a combined capacity of 10,000 worshippers in its multi-roomed auditoriums, hosting thousands of worshippers weekly while housing a Food and Emergency Bank that serves various communities in Lagos and environs with free food, clothing, and emergency supplies.
-              </p>
-            </div>
-
-            <div className="relative">
-              <div className="overflow-hidden rounded-3xl border border-stone-200/80 shadow-xl">
-                <Image
-                  src="https://arkoflightforallnations.com/wp-content/uploads/2025/09/main-hall-1-1.jpg"
-                  alt="Main Worship Hall of the Ark of Light"
-                  width={1024}
-                  height={768}
-                  className="aspect-[4/3] w-full object-cover"
-                />
-              </div>
-              <div className="mt-6 grid grid-cols-3 gap-4 border-t border-stone-200/80 pt-6">
-                <div>
-                  <div className="font-display text-2xl font-bold text-stone-950">
-                    10,000
-                  </div>
-                  <div className="mt-1 text-xs text-stone-500">
-                    Combined Capacity
-                  </div>
-                </div>
-                <div>
-                  <div className="font-display text-2xl font-bold text-stone-950">
-                    ~9,000m²
-                  </div>
-                  <div className="mt-1 text-xs text-stone-500">
-                    Oregun, Ikeja
-                  </div>
-                </div>
-                <div>
-                  <div className="font-display text-2xl font-bold text-stone-950">
-                    Nov 11, 2023
-                  </div>
-                  <div className="mt-1 text-xs text-stone-500">
-                    Launch Date
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div className="prose prose-lg">
+            <div className="eyebrow rv">The Facility</div>
+            <h2 className="h2 rv rv-d1">A sanctuary of refuge, food bank and{" "}<em>emergency response center</em></h2>
+            <p className="rv rv-d2">The facility which sits on almost 9,000 square meters of prime property located in the high value commercial area of Oregun, Ikeja, serves as a sanctuary of refuge, food bank and emergency response center for local, national and international charity efforts.</p>
+            <p className="rv rv-d2">The multi-billion Naira facility has a combined capacity of 10,000 worshippers in its multi-roomed auditoriums, hosting thousands of worshippers weekly while housing a Food and Emergency Bank that serves various communities in Lagos and environs with free food, clothing, and emergency supplies.</p>
           </div>
-        </section>
-
-        {/* Architectural Landmark & Amenities */}
-        <section className="border-y border-stone-200/80 bg-stone-50/60 py-20">
-          <div className="mx-auto max-w-6xl px-6">
-            <div className="mb-12 text-center">
-              <p className="text-xs font-semibold tracking-widest text-amber-700 uppercase">
-                Architectural Landmark
-              </p>
-              <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-stone-950 sm:text-4xl">
-                Iconic Arches, Paved Grounds &amp; Garden Scenery
-              </h2>
-              <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-stone-700">
-                This architectural landmark which features iconic arches, 100% paved floors, and beautiful garden scenery also houses:
-              </p>
-            </div>
-
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {amenities.map((item) => (
-                <div
-                  key={item}
-                  className="flex items-center gap-3 rounded-2xl border border-stone-200/90 bg-white p-5 shadow-xs transition-colors hover:border-amber-300"
-                >
-                  <span className="size-2 rounded-full bg-amber-500 shrink-0" />
-                  <span className="font-display text-base font-semibold text-stone-900">
-                    {item}
-                  </span>
-                </div>
-              ))}
-            </div>
-
-            <p className="mt-8 text-center text-sm font-medium text-stone-600">
-              and other amenities for a serene atmosphere of prayer, fellowship and worship.
-            </p>
+        </div>
+      </section>
+      <section className="sec sec-dark">
+        <div className="wrap">
+          <div className="stat-row">
+            <div className="rv"><Counter to={10000} /><small>Worshippers capacity</small></div>
+            <div className="rv rv-d1"><Counter to={9000} /><b><sup>m²</sup></b><small>Of prime property</small></div>
+            <div className="rv rv-d2"><Counter to={30} /><b><sup>+</sup></b><small>Nations at the G3 Intl. Conference</small></div>
+            <div className="rv rv-d3"><Counter to={4} /><small>Continents represented</small></div>
           </div>
-        </section>
-
-        {/* International Visitors & G3 Conference Section */}
-        <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-          <div className="rounded-3xl border border-amber-200/80 bg-gradient-to-br from-amber-50/60 via-white to-orange-50/40 p-8 shadow-sm md:p-14">
-            <div className="grid items-center gap-8 lg:grid-cols-12">
-              <div className="lg:col-span-8">
-                <p className="text-xs font-semibold tracking-widest text-amber-700 uppercase">
-                  Global Gatherings &amp; Delegations
-                </p>
-                <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-stone-950 sm:text-4xl">
-                  Greater Glory Gathering (G3) Intl. Conference
-                </h2>
-                <p className="mt-5 text-base leading-relaxed text-stone-700">
-                  Since its launch in November 2023, the Ark of Light for all Nations has received visitors from many parts of the world who have come to witness the grace of God, including at the annual Greater Glory Gathering (G3) Intl. Conference which had guests and delegates from over 30 nations and 4 continents in attendance.
-                </p>
-                <p className="mt-4 text-sm font-semibold text-stone-900">
-                  To attend conferences at the Ark of Light for all Nations or to access the annual programme itinerary, please visit www.arkoflightforallnations.org
-                </p>
-              </div>
-              <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
-                <a
-                  href="https://www.arkoflightforallnations.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full rounded-full bg-gradient-to-r from-amber-500 to-orange-600 px-7 py-3.5 text-center text-sm font-semibold text-white shadow-lg shadow-amber-500/25 transition-opacity hover:opacity-90 sm:w-auto"
-                >
-                  Visit arkoflightforallnations.org &rarr;
-                </a>
-                <Link
-                  href="/contact"
-                  className="w-full rounded-full border border-stone-300 bg-white px-7 py-3.5 text-center text-sm font-semibold text-stone-800 shadow-xs transition-colors hover:bg-stone-50 hover:border-stone-400 sm:w-auto"
-                >
-                  Plan Your Visit
-                </Link>
-              </div>
-            </div>
+        </div>
+      </section>
+      <section className="sec">
+        <div className="wrap split top">
+          <div className="sticky">
+            <div className="eyebrow rv">Amenities</div>
+            <h2 className="h2 rv rv-d1">This architectural landmark which features iconic arches, 100% paved floors, and beautiful garden scenery also houses</h2>
+            <p className="rv rv-d2" style={{ color: "var(--muted)" }}>…and other amenities for a serene atmosphere of prayer, fellowship and worship.</p>
           </div>
-        </section>
-      </main>
-      <Footer />
+          <ul className="amen-list">
+            <li className="rv"><span>01</span>Bible School</li>
+            <li className="rv"><span>02</span>Tuition Free Primary &amp; Secondary Schools</li>
+            <li className="rv"><span>03</span>Music Recording Studios</li>
+            <li className="rv"><span>04</span>Conference Rooms</li>
+            <li className="rv"><span>05</span>Prayer Mountain</li>
+            <li className="rv"><span>06</span>Lounges &amp; Lodges</li>
+            <li className="rv"><span>07</span>Multipurpose Event Halls</li>
+            <li className="rv"><span>08</span>Christian Bookshop</li>
+          </ul>
+        </div>
+      </section>
+      <section className="facilities" style={{ paddingTop: "0" }}>
+        <div className="wrap sec-head">
+          <div>
+            <div className="eyebrow rv">Spiritual Spaces · Community &amp; Relaxation Areas</div>
+            <h2 className="rv rv-d1">Facilities</h2>
+          </div>
+          <div className="track-ctrl"><button data-dir="-1" aria-label="Previous">←</button><button data-dir="1" aria-label="Next">→</button></div>
+        </div>
+        <div className="track">
+          <figure className="fac">
+            <div className="ph"><Image src="/images/worship-3.webp" alt="Main auditorium" width={1400} height={788} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Multi-roomed Auditoriums</h4>
+          </figure>
+          <figure className="fac">
+            <div className="ph"><Image src="/images/bible-class.webp" alt="Bible School" width={1400} height={932} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Bible School</h4>
+          </figure>
+          <figure className="fac">
+            <div className="ph"><Image src="/images/prayer-garden.webp" alt="Prayer garden" width={1400} height={758} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Prayer Garden</h4>
+          </figure>
+          <figure className="fac">
+            <div className="ph"><Image src="/images/bookshop.webp" alt="Christian Bookshop" width={1400} height={1050} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Christian Bookshop</h4>
+          </figure>
+          <figure className="fac">
+            <div className="ph"><Image src="/images/prophets-lounge-2.webp" alt="Lounge" width={1400} height={1050} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Lounges &amp; Lodges</h4>
+          </figure>
+          <figure className="fac">
+            <div className="ph"><Image src="/images/board-room.webp" alt="Board room" width={1400} height={838} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Conference Rooms</h4>
+          </figure>
+          <figure className="fac">
+            <div className="ph"><Image src="/images/dining.webp" alt="Dining area" width={1400} height={746} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Dining Area</h4>
+          </figure>
+          <figure className="fac">
+            <div className="ph"><Image src="/images/reception-area.webp" alt="Reception area" width={1400} height={1050} sizes="(max-width: 600px) 80vw, 440px" /></div>
+            <h4>Reception Area</h4>
+          </figure>
+        </div>
+      </section>
+      <section className="sec sec-ivory">
+        <div className="wrap split">
+          <div className="prose prose-lg">
+            <div className="eyebrow rv">G3 Intl. Conference</div>
+            <h2 className="h2 rv rv-d1">Visitors from many parts of the world</h2>
+            <p className="rv rv-d2">Since its launch in November 2023, the Ark of Light for all Nations has received visitors from many parts of the world who have come to witness the grace of God, including at the annual Greater Glory Gathering (G3) Intl. Conference which had guests and delegates from over 30 nations and 4 continents in attendance.</p>
+            <p className="rv rv-d3">To attend conferences at the Ark of Light for all Nations or to access the annual programme itinerary, please visit{" "}<a href="https://www.arkoflightforallnations.org" style={{ color: "var(--ink)", borderBottom: "1px solid var(--gold)" }}>www.arkoflightforallnations.org</a></p>
+          </div>
+          <div className="split-media rv">
+            <div className="rounded" style={{ aspectRatio: "5/4" }}><Image src="/images/worship-glory.webp" alt="Greater Glory Gathering at the Ark of Light" width={1400} height={934} sizes="(max-width: 1000px) 100vw, 50vw" /></div>
+          </div>
+        </div>
+      </section>
+      <section className="sec">
+        <div className="wrap">
+          <div className="sec-head"><div>
+            <div className="eyebrow rv">#Arkoflightforallnation</div>
+            <h2 className="rv rv-d1">Our Services</h2>
+          </div><Link className="link rv" href="/services">Our Services{" "}<span className="arrow">→</span></Link></div>
+          <div className="feat-grid" style={{ gridTemplateColumns: "repeat(3,1fr)" }}><Link className="feat rv" href="/sanctuary-of-refuge"><span className="n">01</span><h3>Sanctuary of Refuge</h3><p>To host vibrant worship every week, where people from all walks of life meet to fellowship with God&apos;s word in an atmosphere of joy and faith.</p></Link>{" "}<Link className="feat rv rv-d1" href="/food-bank"><span className="n">02</span><h3>Food Bank Storage</h3><p>To train, provide food and relief items to 20,000 less privileged families every year.</p></Link>{" "}<Link className="feat rv rv-d2" href="/emergency-response"><span className="n">03</span><h3>Emergency Response Centre</h3><p>To provide immediate assistance and support in times of crisis, natural disasters, or humanitarian emergencies.</p></Link></div>
+        </div>
+      </section>
+      <section className="sec sec-ivory">
+        <div className="wrap split top">
+          <div>
+            <div className="eyebrow rv">The Isaiah Wealth Initiative</div>
+            <h2 className="h2 rv rv-d1">OneSound Charity &amp; TIWI</h2>
+            <p className="rv rv-d2" style={{ color: "var(--muted)", fontSize: "19px" }}>Ark food bank lagos is operated by OneSound Charity, an arm of The Isaiah Wealth Initiative (TIWI), which also operates through other arms to provide humanitarian interventions targeted at the less privileged, especially women and children in the society. These include:</p>
+          </div>
+          <ul className="tags rv rv-d2">
+            <li>Barnabas</li>
+            <li>Five Loaves</li>
+            <li>City Inner Missions</li>
+            <li>Father&apos;s Orphanage</li>
+            <li>Healing Care</li>
+            <li>Paul &amp; Silas Foundation</li>
+            <li>Trusted Friends</li>
+            <li>Love Makeover</li>
+            <li>Lifted</li>
+            <li>The Empowerment Network</li>
+            <li>Pact for Israel</li>
+            <li>Elders Support Programme</li>
+            <li>First World Africa</li>
+            <li>Joint Church Action</li>
+            <li>Youth Empowerment</li>
+          </ul>
+        </div>
+      </section>
+      <section className="sec sec-dark">
+        <div className="wrap">
+          <div className="eyebrow rv" style={{ marginBottom: "20px" }}>We Are Transforming Communities Across the Globe</div>
+          <div className="stat-row">
+            <div className="rv"><Counter to={5000} /><b><sup>+</sup></b><small>Beneficiaries</small></div>
+            <div className="rv rv-d1"><Counter to={1500} /><b><sup>+</sup></b><small>Volunteers</small></div>
+            <div className="rv rv-d2"><Counter to={20} /><b><sup>+</sup></b><small>Successful Projects</small></div>
+            <div className="rv rv-d3"><Counter to={25} /><small>Countries Covered</small></div>
+          </div>
+        </div>
+      </section>
+      <section className="sec" style={{ paddingTop: "0" }}>
+        <div className="wrap">
+          <div className="cta-band rv"><div>
+            <div className="eyebrow">Head Office</div>
+            <h2>Plan to Visit</h2>
+          </div>{" "}<Link className="btn btn-gold" href="/contact">Contact Us{" "}<span className="arrow">→</span></Link></div>
+        </div>
+      </section>
     </>
   );
 }

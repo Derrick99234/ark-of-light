@@ -1,207 +1,86 @@
-"use client";
+import type { Metadata } from "next";
+import Link from "next/link";
+import Image from "next/image";
+import { CopyButton } from "@/app/components/copy-button";
 
-import { useState } from "react";
-import Navbar from "../components/navbar";
-import Footer from "../components/footer";
-
-const localAccounts = [
-  {
-    purpose: "Ark Food Bank & Charity Outreaches",
-    bank: "Zenith Bank",
-    accountNumber: "1228490214",
-    accountName: "OneSound Charity / Ark of Light",
-  },
-  {
-    purpose: "Tithes & General Ministry",
-    bank: "Zenith Bank",
-    accountNumber: "1013402839",
-    accountName: "Gospel Pillars International Churches",
-  },
-  {
-    purpose: "Building & Campus Expansion",
-    bank: "Access Bank",
-    accountNumber: "0058291048",
-    accountName: "Ark of Light for All Nations Project",
-  },
-];
+export const metadata: Metadata = {
+  title: "Give",
+  description: "Give to Gospel Pillars Int'l and the Ark of Light for All Nations.",
+  alternates: { canonical: "/give" },
+};
 
 export default function GivePage() {
-  const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
-
-  const handleCopy = (accNum: string, index: number) => {
-    navigator.clipboard.writeText(accNum);
-    setCopiedIndex(index);
-    setTimeout(() => setCopiedIndex(null), 2500);
-  };
-
   return (
     <>
-      <Navbar />
-      <main className="flex-1 bg-white text-stone-900">
-        {/* Page Hero */}
-        <section className="relative overflow-hidden border-b border-stone-200/80 bg-gradient-to-b from-stone-50 via-white to-amber-50/30 py-20 md:py-28">
-          <div
-            aria-hidden
-            className="absolute inset-0 bg-cover bg-center opacity-10"
-            style={{
-              backgroundImage:
-                "url(https://arkoflightforallnations.com/wp-content/uploads/2025/02/OPEN-PANTRY-DECEMBER-2024-4-1.webp)",
-            }}
-          />
-          <div
-            aria-hidden
-            className="absolute -top-32 right-1/4 h-80 w-80 rounded-full bg-amber-200/30 blur-3xl"
-          />
-          <div className="relative mx-auto max-w-6xl px-6">
-            <p className="mb-4 text-xs font-semibold tracking-widest text-amber-700 uppercase">
-              Giving &amp; Partnership
-            </p>
-            <h1 className="max-w-3xl font-display text-4xl font-bold tracking-tight text-stone-950 sm:text-5xl lg:text-6xl">
-              Partner With the Ark — Transform Lives Across Nations
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
-              Your generosity directly sustains weekly sanctuary worship, feeding 20,000 less privileged families every year, and rapid humanitarian relief in crises.
-            </p>
-          </div>
-        </section>
-
-        {/* Scripture Quote */}
-        <section className="border-b border-stone-200/80 bg-stone-50/70 py-10">
-          <div className="mx-auto max-w-4xl px-6 text-center">
-            <blockquote className="font-display text-lg italic text-stone-800 sm:text-xl">
-              &ldquo;Whoever is kind to the poor lends to the Lord, and He will reward them for what they have done.&rdquo;
-            </blockquote>
-            <p className="mt-2 text-xs font-semibold tracking-wider text-amber-700 uppercase">
-              Proverbs 19:17
-            </p>
-          </div>
-        </section>
-
-        {/* Giving Methods */}
-        <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-          <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-            {/* Left: Local Bank Transfer Details */}
-            <div className="lg:col-span-7">
-              <p className="text-xs font-semibold tracking-widest text-amber-700 uppercase">
-                Direct Bank Transfer
-              </p>
-              <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-stone-950">
-                Local Accounts (Nigeria)
-              </h2>
-              <p className="mt-2 text-sm text-stone-600">
-                You can transfer directly into any of the dedicated project accounts below:
-              </p>
-
-              <div className="mt-8 space-y-5">
-                {localAccounts.map((acc, i) => (
-                  <div
-                    key={acc.purpose}
-                    className="rounded-3xl border border-stone-200/80 bg-white p-7 shadow-xs transition-shadow hover:shadow-md hover:border-amber-300"
-                  >
-                    <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                      <div>
-                        <span className="text-xs font-semibold text-amber-700">
-                          {acc.purpose}
-                        </span>
-                        <div className="mt-1 font-mono text-2xl font-bold tracking-wider text-stone-950">
-                          {acc.accountNumber}
-                        </div>
-                        <div className="mt-1 text-xs text-stone-600">
-                          <strong>{acc.bank}</strong> · {acc.accountName}
-                        </div>
-                      </div>
-
-                      <button
-                        type="button"
-                        onClick={() => handleCopy(acc.accountNumber, i)}
-                        className={`inline-flex shrink-0 items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-semibold transition-all ${copiedIndex === i
-                          ? "bg-emerald-600 text-white"
-                          : "bg-stone-100 text-stone-700 hover:bg-stone-200"
-                          }`}
-                      >
-                        {copiedIndex === i ? (
-                          <>
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                              <polyline points="20 6 9 17 4 12" />
-                            </svg>
-                            Copied!
-                          </>
-                        ) : (
-                          <>
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
-                              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-                            </svg>
-                            Copy Account
-                          </>
-                        )}
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Right: Online Giving & International Wires */}
-            <div className="lg:col-span-5 space-y-6">
-              {/* Online Giving Card */}
-              <div className="rounded-3xl border border-amber-200/80 bg-gradient-to-br from-amber-50 via-white to-orange-50/40 p-8 shadow-xs">
-                <p className="text-xs font-semibold tracking-widest text-amber-700 uppercase">
-                  Instant Online Portal
-                </p>
-                <h3 className="mt-2 font-display text-2xl font-bold text-stone-950">
-                  Give With Debit or Credit Card
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-stone-600">
-                  Support securely from any country using Visa, Mastercard, Apple Pay, or international cards through our global ministry portal.
-                </p>
-                <div className="mt-6">
-                  <a
-                    href="https://gospelpillars.org/give/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-amber-500 to-orange-600 py-3.5 text-sm font-semibold text-white shadow-md shadow-amber-500/25 transition-opacity hover:opacity-90"
-                  >
-                    Proceed to Online Giving &rarr;
-                  </a>
-                </div>
-              </div>
-
-              {/* International Wire Info */}
-              <div className="rounded-3xl border border-stone-200/80 bg-white p-8 shadow-xs">
-                <p className="text-xs font-semibold tracking-widest text-amber-700 uppercase">
-                  International Pilgrims &amp; Partners
-                </p>
-                <h3 className="mt-2 font-display text-xl font-bold text-stone-950">
-                  International Wire Transfers
-                </h3>
-                <p className="mt-3 text-xs leading-relaxed text-stone-600">
-                  For partners giving in USD ($), GBP (&pound;), or EUR (&euro;), please reach out directly to our international finance desk for corresponding SWIFT and IBAN details:
-                </p>
-                <ul className="mt-4 space-y-2 text-xs text-stone-600">
-                  <li><strong>United Kingdom:</strong> +44 7493 345 240</li>
-                  <li><strong>United States:</strong> +1 682 410 0027</li>
-                  <li><strong>Canada:</strong> +1 647 563 8691</li>
-                  <li><strong>Finance Desk Email:</strong> office@arkoflightforallnations.com</li>
-                </ul>
-              </div>
+      <header className="phero phero-short"><Image src="/images/worship-4.webp" alt="" width={1266} height={949} sizes="100vw" preload />{" "}<div className="wrap">
+        <div className="crumbs fade-in"><Link href="/">Home</Link><span>/</span><span>Give</span></div>
+        <div className="eyebrow fade-in" style={{ marginTop: "18px" }}>Give</div>
+        <h1><span className="line"><span>Take Advantage Of Our</span></span><span className="line"><span><em>Easy Payment System</em></span></span></h1>
+      </div></header>
+      <section className="sec">
+        <div className="wrap">
+          <div className="cta-band rv" style={{ marginBottom: "80px" }}><div>
+            <div className="eyebrow">Give online</div>
+            <h2>Sow Now</h2>
+          </div>{" "}<a className="btn btn-gold" href="https://flutterwave.com/pay/arkoflightcentralaccount" target="_blank" rel="noopener">SOW Now{" "}<span className="arrow">→</span></a></div>
+          <div className="sec-head">
+            <div>
+              <div className="eyebrow rv">Bank Transfer</div>
+              <h2 className="rv rv-d1">Account Details</h2>
             </div>
           </div>
-        </section>
-
-        {/* Accountability Pledge */}
-        <section className="border-t border-stone-200/80 bg-stone-50/60 py-16">
-          <div className="mx-auto max-w-4xl px-6 text-center">
-            <h3 className="font-display text-2xl font-bold text-stone-950">
-              Our Commitment to Faithful Stewardship
-            </h3>
-            <p className="mx-auto mt-3 max-w-2xl text-xs leading-relaxed text-stone-600">
-              Every seed sown into the Ark of Light for All Nations is audited, faithfully allocated, and invested directly into community feeding programs, crisis intervention, vulnerable families care, and gospel advancement.
-            </p>
+          <div className="acct-grid">
+            <article className="acct rv rv-d0">
+              <h3>Offering</h3>
+              <div className="acct-line"><p>Gospel Pillars Int&apos;l Church Lag HQ</p><div className="no"><b>1015224331</b><CopyButton text="1015224331" /></div><small>Zenith Bank</small></div>
+            </article>
+            <article className="acct rv rv-d1">
+              <h3>Tithes</h3>
+              <div className="acct-line"><p>Gospel Pillars Ministry Lagos</p><div className="no"><b>1012870407</b><CopyButton text="1012870407" /></div><small>Zenith Bank</small></div>
+            </article>
+            <article className="acct rv rv-d2">
+              <h3>Special Seed</h3>
+              <div className="acct-line"><p>Isaiah Wealth Ministry Seed</p><div className="no"><b>1221623104</b><CopyButton text="1221623104" /></div><small>Zenith Bank</small></div>
+            </article>
+            <article className="acct rv rv-d0">
+              <h3>Partnership Account Details</h3>
+              <div className="acct-line"><p>Gospel Pillars Ministry Hip</p><div className="no"><b>1012861782</b><CopyButton text="1012861782" /></div><small>Zenith Bank</small></div>
+              <div className="acct-line"><p>OneSound Revival F. Partnership</p><div className="no"><b>1228564552</b><CopyButton text="1228564552" /></div><small>Zenith Bank</small></div>
+            </article>
+            <article className="acct rv rv-d1">
+              <h3>Program and Crusade Account Details</h3>
+              <div className="acct-line"><p>Isaiah Wealth Ministry Program</p><div className="no"><b>1015613322</b><CopyButton text="1015613322" /></div><small>Zenith Bank</small></div>
+              <div className="acct-line"><p>Isaiah Wealth Ministry Crusade</p><div className="no"><b>2023803602</b><CopyButton text="2023803602" /></div><small>Zenith Bank</small></div>
+            </article>
+            <article className="acct rv rv-d2">
+              <h3>Thanksgiving Account Details</h3>
+              <div className="acct-line"><p>Gospel Pillars Int&apos;l Operations</p><div className="no"><b>1015307166</b><CopyButton text="1015307166" /></div><small>Zenith Bank</small></div>
+              <div className="acct-line"><p>Isaiah Wealth Ministry</p><div className="no"><b>0210031772</b><CopyButton text="0210031772" /></div><small>Guaranty Trust Bank</small></div>
+            </article>
+            <article className="acct rv rv-d0">
+              <h3>Ark Project Account Details</h3>
+              <div className="acct-line">
+                <p>The Isaiah Wealth Initiative</p>
+                <div className="no"><b>1013167948</b><CopyButton text="1013167948" /></div>
+              </div>
+              <div className="acct-line"><p>The Isaiah Wealth Initiative Children</p><div className="no"><b>1222815087</b><CopyButton text="1222815087" /></div><small>Zenith Bank</small></div>
+              <div className="acct-line"><p>The Isaiah Wealth Initiative Hospital and Prison</p><div className="no"><b>2023803602</b><CopyButton text="2023803602" /></div><small>Zenith Bank</small></div>
+            </article>
           </div>
-        </section>
-      </main>
-      <Footer />
+        </div>
+      </section>
+      <section className="sec sec-ivory">
+        <div className="wrap split">
+          <div>
+            <div className="eyebrow rv">Partnership</div>
+            <h2 className="h2 rv rv-d1">Onesound Higher Impact Partnership</h2>
+            <p className="rv rv-d2" style={{ color: "var(--muted)", fontSize: "19px" }}>Onesound Higher Impact Partnership (OHIP) is a financial commitment towards the spread of the gospel of Jesus Christ all around the world. HIP gives you a unique opportunity to touch lives on a global scale right from the comfort of your home.</p>
+          </div>
+          <div className="split-media rv">
+            <div className="arch"><Image src="/images/worship-5.webp" alt="Worship at the Ark of Light" width={1371} height={1028} sizes="(max-width: 1000px) 100vw, 50vw" /></div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
