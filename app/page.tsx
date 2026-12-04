@@ -206,7 +206,7 @@ export default function HomePage() {
         </div>
       </section>
       <section className="wrap" id="volunteer">
-        <div className="vol rv"><Image src="/images/pantry-hall.webp" alt="Volunteers and beneficiaries at the Ark Food Bank" width={1280} height={673} sizes="(max-width: 1000px) 100vw, 50vw" />{" "}<div className="eyebrow">Ark Of Light Food Bank</div>{" "}<h2>Become a Volunteer</h2>{" "}<p>Send us a message</p>{" "}<Link className="btn btn-gold" href="/volunteer">Contact us{" "}<span className="arrow">→</span></Link></div>
+        <div className="vol rv"><Image src="/images/volunteers-packing.webp" alt="Ark Food Bank volunteers packing food with a beneficiary at an Open Pantry Day" width={1280} height={796} sizes="(max-width: 1240px) 100vw, 1184px" />{" "}<div className="eyebrow">Ark Of Light Food Bank</div>{" "}<h2>Become a Volunteer</h2>{" "}<p>Send us a message</p>{" "}<Link className="btn btn-gold" href="/volunteer">Contact us{" "}<span className="arrow">→</span></Link></div>
       </section>
       <section className="fc" id="contact">
         <div className="wrap fc-grid">
