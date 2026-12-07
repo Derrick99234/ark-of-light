@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_NG",
     description,
-    images: [{ url: "/images/building-gold.webp", alt: "The Ark of Light for All Nations building, Alausa Ikeja, Lagos" }],
+    images: [{ url: "/images/building-aerial-golden.webp", width: 2400, height: 1687, alt: "Aerial view of the Ark of Light for All Nations building, Alausa Ikeja, Lagos" }],
   },
   twitter: { card: "summary_large_image" },
 };

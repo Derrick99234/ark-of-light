@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "The Ark Food Bank: Thousands Benefit From Feeding & Medical Outreach in Benin City",
   description: "A large-scale feeding and medical outreach at the Sam Ogbemudia Stadium in Benin City provided relief to over two thousand families.",
   alternates: { canonical: "/blog/benin-outreach" },
-  openGraph: { type: "article", title: "The Ark Food Bank: Thousands Benefit From Feeding & Medical Outreach in Benin City", description: "A large-scale feeding and medical outreach at the Sam Ogbemudia Stadium in Benin City provided relief to over two thousand families." },
+  openGraph: { type: "article", siteName: "Ark of Light for All Nations", images: ["/images/news-benin.webp"], title: "The Ark Food Bank: Thousands Benefit From Feeding & Medical Outreach in Benin City", description: "A large-scale feeding and medical outreach at the Sam Ogbemudia Stadium in Benin City provided relief to over two thousand families." },
 };
 
 export default function TheArkFoodBankThousandsBenefitFromFeedinPage() {

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Ark of Light Food and Emergency Bank brings relief to over 1,500 Families",
   description: "The Ark of Light Food and Emergency bank opened its doors to over 1,500 families seeking to benefit from its Open pantry day.",
   alternates: { canonical: "/blog/relief-1500-families" },
-  openGraph: { type: "article", title: "Ark of Light Food and Emergency Bank brings relief to over 1,500 Families", description: "The Ark of Light Food and Emergency bank opened its doors to over 1,500 families seeking to benefit from its Open pantry day." },
+  openGraph: { type: "article", siteName: "Ark of Light for All Nations", images: ["/images/pantry-women.webp"], title: "Ark of Light Food and Emergency Bank brings relief to over 1,500 Families", description: "The Ark of Light Food and Emergency bank opened its doors to over 1,500 families seeking to benefit from its Open pantry day." },
 };
 
 export default function ArkOfLightFoodAndEmergencyBankBringsReliPage() {

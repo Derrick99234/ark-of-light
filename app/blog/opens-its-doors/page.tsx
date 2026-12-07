@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Ark of Light Food and Emergency Bank Opens Its Doors",
   description: "On December 10th, 2023, the Ark of Light Food and Emergency Bank held its grand opening, prepared to serve over 1,000 families in need.",
   alternates: { canonical: "/blog/opens-its-doors" },
-  openGraph: { type: "article", title: "Ark of Light Food and Emergency Bank Opens Its Doors", description: "On December 10th, 2023, the Ark of Light Food and Emergency Bank held its grand opening, prepared to serve over 1,000 families in need." },
+  openGraph: { type: "article", siteName: "Ark of Light for All Nations", images: ["/images/opening-2.webp"], title: "Ark of Light Food and Emergency Bank Opens Its Doors", description: "On December 10th, 2023, the Ark of Light Food and Emergency Bank held its grand opening, prepared to serve over 1,000 families in need." },
 };
 
 export default function ArkOfLightFoodAndEmergencyBankOpensItsDoPage() {

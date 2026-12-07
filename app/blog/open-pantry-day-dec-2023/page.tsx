@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Food bank Open pantry day",
   description: "On the 18th of December, 2023, The Ark of Light Food and Emergency Bank opened its pantry doors for a day of giving and festivities.",
   alternates: { canonical: "/blog/open-pantry-day-dec-2023" },
-  openGraph: { type: "article", title: "Food bank Open pantry day", description: "On the 18th of December, 2023, The Ark of Light Food and Emergency Bank opened its pantry doors for a day of giving and festivities." },
+  openGraph: { type: "article", siteName: "Ark of Light for All Nations", images: ["/images/opening-4.webp"], title: "Food bank Open pantry day", description: "On the 18th of December, 2023, The Ark of Light Food and Emergency Bank opened its pantry doors for a day of giving and festivities." },
 };
 
 export default function FoodBankOpenPantryDayPage() {

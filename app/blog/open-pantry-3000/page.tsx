@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Ark Food Bank: Impacting 3,000 Families Through Its Open Pantry Day",
   description: "On Thursday, December 19, 2024, over 3,000 families gathered at the Ark food bank not just to receive food but to experience love and compassion.",
   alternates: { canonical: "/blog/open-pantry-3000" },
-  openGraph: { type: "article", title: "Ark Food Bank: Impacting 3,000 Families Through Its Open Pantry Day", description: "On Thursday, December 19, 2024, over 3,000 families gathered at the Ark food bank not just to receive food but to experience love and compassion." },
+  openGraph: { type: "article", siteName: "Ark of Light for All Nations", images: ["/images/news-open-pantry-3000.webp"], title: "Ark Food Bank: Impacting 3,000 Families Through Its Open Pantry Day", description: "On Thursday, December 19, 2024, over 3,000 families gathered at the Ark food bank not just to receive food but to experience love and compassion." },
 };
 
 export default function ArkFoodBankImpacting3000FamiliesThroughIPage() {
