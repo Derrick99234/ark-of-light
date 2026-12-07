@@ -13,7 +13,7 @@ export default function HomePage() {
   return (
     <>
       <header className="hero">
-        <div className="hero-media"><Image src="/images/building-gold.webp" alt="The Ark of Light for All Nations building, Alausa Ikeja, Lagos" width={1270} height={1694} sizes="100vw" preload /></div>
+        <div className="hero-media"><Image src="/images/building-aerial-golden.webp" alt="Aerial view of the Ark of Light for All Nations building, Alausa Ikeja, Lagos" width={2400} height={1687} sizes="100vw" preload /></div>
         <div className="wrap">
           <h1><span className="line"><span>Ark of Light</span></span><span className="line"><span><em>for All Nations</em></span></span></h1>
           <div className="hero-row fade-in">
